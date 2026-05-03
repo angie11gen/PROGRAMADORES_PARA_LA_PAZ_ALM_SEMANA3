@@ -1,0 +1,6 @@
+REPOSITORIO:
+Un repositorio es un sitio donde se guardan líneas de código, documentos de tipo .txt, .js entre otros en donde se permite mantener en la nube toda la información que se construye para uso personal o grupal.
+COMMIT:
+Es una confirmación de que se hayan guardado de manera satisfactoria el proyecto dentro de la terminal generando una copia permanente en el disco duro y si es de subirla a la nube normalmente lleva un mensaje.
+PUSH:
+Es el encargado de subir los cambios respectivos que se han realizado en los archivos que se encuentran en edición ya puede ser desde el pc o en linea utilizando diferentes plataformas de programación. 
